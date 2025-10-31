@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Glamara Beauty Theme - Elegant Beige & Mauve Pink */
+    --background: 30 20% 88%;
+    --foreground: 320 20% 20%;
+
+    --card: 30 25% 92%;
+    --card-foreground: 320 20% 20%;
+
+    --popover: 30 28% 94%;
+    --popover-foreground: 320 20% 20%;
+
+    --primary: 320 25% 45%;
+    --primary-foreground: 30 30% 98%;
+
+    --secondary: 30 22% 85%;
+    --secondary-foreground: 320 25% 30%;
+
+    --muted: 30 18% 82%;
+    --muted-foreground: 320 15% 45%;
+
+    --accent: 340 35% 65%;
+    --accent-foreground: 320 30% 15%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 30 30% 98%;
+
+    --border: 30 20% 75%;
+    --input: 30 22% 85%;
+    --ring: 320 25% 45%;
+
+    --radius: 1rem;
+
+    /* Glamara Custom Tokens */
+    --glamara-beige-dark: 30 20% 75%;
+    --glamara-beige-light: 30 28% 94%;
+    --glamara-pink-primary: 320 25% 45%;
+    --glamara-pink-accent: 340 35% 65%;
+    --glamara-mauve: 310 22% 55%;
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(30 25% 88%) 0%, hsl(340 20% 85%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(30 28% 94%) 0%, hsl(30 22% 90%) 100%);
+    --gradient-button: linear-gradient(135deg, hsl(320 25% 45%) 0%, hsl(310 30% 50%) 100%);
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(320 25% 45% / 0.15);
+    --shadow-elevated: 0 10px 40px -10px hsl(320 25% 45% / 0.25);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 320 25% 12%;
+    --foreground: 30 30% 95%;
+
+    --card: 320 20% 16%;
+    --card-foreground: 30 28% 94%;
+
+    --popover: 320 22% 18%;
+    --popover-foreground: 30 28% 94%;
+
+    --primary: 340 35% 65%;
+    --primary-foreground: 320 30% 10%;
+
+    --secondary: 320 18% 22%;
+    --secondary-foreground: 30 28% 94%;
+
+    --muted: 320 15% 25%;
+    --muted-foreground: 30 20% 70%;
+
+    --accent: 320 25% 45%;
+    --accent-foreground: 30 30% 98%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 30 30% 98%;
+
+    --border: 320 18% 28%;
+    --input: 320 18% 22%;
+    --ring: 340 35% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background: var(--gradient-hero);
+    background-attachment: fixed;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+}
+
+@layer utilities {
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+  
+  .gradient-button {
+    background: var(--gradient-button);
+  }
+  
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+}
